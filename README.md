@@ -2,23 +2,23 @@
 
 This project is a machine learning application that predicts car prices based on various car features. It features an interactive web interface developed with Streamlit.
 
-## 📋 About the Project
+##  About the Project
 
 This application uses car data collected from **Ouedkniss.com**, one of Algeria's largest online marketplaces, to predict car prices based on user-input car specifications.
 
-### 🎯 Project Objective
+###  Project Objective
 - Predict car selling prices using machine learning
 - Provide a user-friendly interface
 - Perform data analysis specific to the Algerian market
 
-## 🚀 Features
+##  Features
 
 - **Interactive Web Interface**: User-friendly interface developed with Streamlit
 - **Machine Learning Model**: Model trained using Linear Regression algorithm
 - **Comprehensive Data Analysis**: Model trained with 6,718 car records
 - **Multiple Feature Support**: Brand, year, mileage, fuel type, transmission type, and more
 
-## 📊 Dataset
+##  Dataset
 
 - **Source**: Ouedkniss.com (Algeria's largest online marketplace)
 - **Data Volume**: 6,718 car records
@@ -35,16 +35,16 @@ This application uses car data collected from **Ouedkniss.com**, one of Algeria'
   - Maximum power
   - Number of seats
 
-## 🛠️ Technologies
+##  Technologies
 
-- **Python 3.x**
+- **Python 3.10**
 - **Streamlit**: Web interface
 - **Pandas**: Data processing
 - **NumPy**: Numerical computations
 - **Scikit-learn**: Machine learning
 - **Pickle**: Model saving/loading
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 212802095/
@@ -58,7 +58,7 @@ This application uses car data collected from **Ouedkniss.com**, one of Algeria'
 └── README.md          # This file
 ```
 
-## 🚀 Installation and Running
+##  Installation and Running
 
 ### Requirements
 ```bash
@@ -72,7 +72,7 @@ streamlit run app.py
 
 The application will run by default at `http://localhost:8501`.
 
-## 💻 Usage
+##  Usage
 
 1. **Open the web interface** (streamlit run app.py)
 2. **Enter car information** from the left sidebar:
